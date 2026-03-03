@@ -11,7 +11,7 @@ diff_program:meld
 #interpreter:python
 
 # Settings for the cpp version
-#executable:${TEXTTEST_HOME}/cpp/cmake-build-debug/test/cpp_texttest/GildedRoseTextTests
+executable:${TEXTTEST_HOME}/cpp/cmake-build-debug/test/cpp_texttest/GildedRoseTextTests
 
 # Settings for the c (cmocka) version
 #executable:${TEXTTEST_HOME}/c_cmocka/cmake-build-debug/main
@@ -36,8 +36,8 @@ diff_program:meld
 #interpreter:python
 
 # Settings for the Ruby version
-executable:${TEXTTEST_HOME}/ruby/texttest_fixture.rb
-interpreter:ruby
+#executable:${TEXTTEST_HOME}/ruby/texttest_fixture.rb
+#interpreter:ruby
 
 # Settings for the C# Core version
 #executable:${TEXTTEST_HOME}/csharpcore/GildedRoseTests/bin/Debug/net8.0/GildedRoseTests
